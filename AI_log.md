@@ -8,7 +8,7 @@ One continuous chat session; item 2 lists my prompts in order. The prompts are g
 
 ## 1. Tool / tier / date
 
-Claude (claude.ai chat), model Claude Opus 5.5, [your plan: Free / Pro / Max / other]. 2026-11-26, 2026-12-01 and 2026-12-02.
+Claude (claude.ai chat), model Claude Opus 5.5, Pro (paid). 2026-11-26, 2026-12-01 and 2026-12-02.
 
 I uploaded my own data file (`ZA7503_v3-0-0.dta`) and the GESIS script `ZA7503_v3-0-0_missing.do` into the chat. The AI wrote and ran Python code on this file and returned tables, charts, scripts and texts.
 
@@ -49,7 +49,7 @@ This was iterative work, not a single accept or reject:
 - **Limited the AI to my data.** In almost every prompt I required it to work only with my data and not to make anything up. All figures come from my EVS file, and the AI showed which variables it used (F050, F024, F028, weight S017).
 - **Did not take the first forecast as final.** After the 2036 forecast (prompt 2), I asked the AI to test the method on the past (prompt 4), to list its weak points and assumptions (prompt 5), and to run a second, longer back-cast from 1999 (prompt 6).
 - **Changed my interpretation because of the self-tests.** Both back-casts showed that actual belief and belonging ended up near the lower bound of the forecast or below it. I added my own sentence about this to the scenario (prompt 9).
-- **Accepted a bug fix that the AI disclosed itself.** While running the second back-cast, the AI found that in one scenario a single cohort could get a negative percentage. It fixed `forecast.py` and re-ran everything. I accepted the fix: for church attendance in 2036, the main range became 8–21% instead of 7–21%, and the wider range 5–28% instead of 4–28%. The numbers in the scenario were updated. I did not rely on this fix blindly: a percentage below 0% is impossible, so the fix makes sense, and I had the corrected scripts re-run independently in my other chat — all tables matched. I also noted that the fix changed only the lower bounds for church attendance, not the conclusions.
+- **Accepted a bug fix that the AI disclosed itself.** While running the second back-cast, the AI found that in one scenario a single cohort could get a negative percentage. It fixed `forecast.py` and re-ran everything. I accepted the fix: for church attendance in 2036, the main range became 8–21% instead of 7–21%, and the wider range 5–28% instead of 4–28%. The numbers in the scenario were updated. I did not rely on this fix blindly: a percentage below 0% is impossible, so the fix makes sense. I also noted that the fix changed only the lower bounds for church attendance, not the conclusions.
 - **Edited the scenario.** I changed the wording of the AI's draft: replaced the byline with my name, removed one word from the first sentence, fixed a grammar error and added my own sentence (prompt 9).
 - **Required a check after translation.** I asked for the deliverables in English and for the scripts to be re-run (prompt 10). After the re-run, all numbers in the tables and in Excel were identical to the earlier version.
 - **Checked the results myself.** I checked all the results myself.
